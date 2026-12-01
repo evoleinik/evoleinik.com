@@ -1,0 +1,29 @@
+{{- $scratch := newScratch }}
+
+{{- if not .Date.IsZero -}}
+{{- $scratch.Add "meta" (slice (printf "<span title='%s'>%s</span>" (.Date) (.Date | time.Format (default ":date_long" site.Params.DateFormat)))) }}
+{{- end }}
+
+{{- if (.Param "ShowReadingTime") -}}
+{{- $scratch.Add "meta" (slice (printf "<span>%s</span>" (i18n "read_time" .ReadingTime | default (printf "%d min" .ReadingTime)))) }}
+{{- end }}
+
+{{- /* Lifetime pageviews from data/views.yaml (scripts/update-views.py, refreshed on every build).
+       The "as of" date in the title is what .github/workflows/refresh-views.yml checks for staleness. */ -}}
+{{- with index (site.Data.views.posts | default dict) (path.Base .RelPermalink) -}}
+{{- $scratch.Add "meta" (slice (printf "<span title='Pageviews since Dec 2025, as of %s'>%s %s</span>" site.Data.views.updated (lang.FormatNumberCustom 0 .) (cond (eq . 1) "view" "views"))) }}
+{{- end }}
+
+{{- if (.Param "ShowWordCount") -}}
+{{- $scratch.Add "meta" (slice (printf "<span>%s</span>" (i18n "words" .WordCount | default (printf "%d words" .WordCount)))) }}
+{{- end }}
+
+{{- if not (.Param "hideAuthor") -}}
+{{- with (partial "author.html" .) }}
+{{- $scratch.Add "meta" (slice (printf "<span>%s</span>" .)) }}
+{{- end }}
+{{- end }}
+
+{{- with ($scratch.Get "meta") }}
+{{- delimit . "&nbsp;·&nbsp;" | safeHTML -}}
+{{- end -}}

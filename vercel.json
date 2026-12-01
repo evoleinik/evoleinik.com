@@ -3,5 +3,6 @@
     "env": {
       "HUGO_VERSION": "0.152.2"
     }
-  }
+  },
+  "buildCommand": "python3 scripts/update-views.py --write || echo 'views: fetch failed, building with the committed data/views.yaml'; hugo --gc"
 }

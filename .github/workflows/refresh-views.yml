@@ -1,0 +1,40 @@
+name: Refresh view counts
+
+# The view counts on posts are written at build time (vercel.json runs scripts/update-views.py
+# before hugo). This rebuilds production once a day through a Vercel deploy hook, so the counts
+# stay fresh between posts without a commit. It then fails red if the live counts are older than
+# yesterday: that means the build could not reach Vercel Analytics and fell back to the committed
+# data/views.yaml, which no other check would notice.
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Rebuild production
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: curl -fsS -X POST "$HOOK" > /dev/null
+
+      - name: Check the live counts are fresh
+        env:
+          PAGE: https://evoleinik.com/
+        run: |
+          asof=$(curl -fsS "$PAGE" | grep -o "Pageviews since Dec 2025, as of [0-9-]*" | head -1 | grep -o '[0-9-]*$' || true)
+          yesterday=$(date -u -d yesterday +%F)
+          if [ -z "$asof" ]; then
+            echo "::error::no view count found on $PAGE; check layouts/partials/post_meta.html"; exit 1
+          fi
+          if [[ "$asof" < "$yesterday" ]]; then
+            echo "::error::live view counts are from $asof, older than $yesterday."
+            echo "The Vercel build could not fetch analytics. Find the 'views:' line in the latest"
+            echo "evoleinik-com build log. Usual fix: the project-scoped token in env"
+            echo "VERCEL_ANALYTICS_TOKEN was revoked or expired; create a new one and set it."
+            exit 1
+          fi
+          echo "view counts as of $asof"

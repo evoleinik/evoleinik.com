@@ -1,10 +1,12 @@
-{{- /* "Most read" under each post: the order from data/most_read.yaml (scripts/update-most-read.py),
-       never the counts. A slug that no longer resolves fails the build rather than vanishing. */ -}}
+{{- /* "Most read" under each post: the top posts in data/views.yaml (scripts/update-views.py).
+       A slug that no longer resolves fails the build rather than vanishing. */ -}}
 {{- $current := . }}
+{{- $ranked := slice }}
+{{- range $slug, $n := site.Data.views.posts }}{{ $ranked = $ranked | append (dict "slug" $slug "views" $n) }}{{ end }}
 {{- $items := slice }}
-{{- range site.Data.most_read.posts }}
+{{- range first 5 (sort $ranked "views" "desc") }}
   {{- $page := site.GetPage (printf "/posts/%s" .slug) }}
-  {{- if not $page }}{{ errorf "data/most_read.yaml: no post %q; rerun scripts/update-most-read.py --write" .slug }}{{ end }}
+  {{- if not $page }}{{ errorf "data/views.yaml: no post %q; rerun scripts/update-views.py --write" .slug }}{{ end }}
   {{- if ne $page.Permalink $current.Permalink }}{{ $items = $items | append $page }}{{ end }}
 {{- end }}
 {{- with first 4 $items }}
