@@ -26,8 +26,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           HEAD_SHA: ${{ github.event.deployment.sha }}
+          DEPLOY_ID: ${{ github.event.deployment.id }}
           REPO: ${{ github.repository }}
         run: |
+          # The daily view-count rebuild (refresh-views.yml) adds another success status to the
+          # same deployment. A second success means nothing new was published: ping nothing.
+          ok=$(gh api "repos/$REPO/deployments/$DEPLOY_ID/statuses" --jq '[.[] | select(.state=="success")] | length')
+          if [ "$ok" -gt 1 ]; then echo "base=$HEAD_SHA" >> "$GITHUB_OUTPUT"; exit 0; fi
           base=""
           for row in $(gh api "repos/$REPO/deployments?environment=Production&per_page=20" \
                          --jq '.[] | "\(.id):\(.sha)"'); do
