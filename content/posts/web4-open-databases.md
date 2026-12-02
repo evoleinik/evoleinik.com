@@ -1,6 +1,7 @@
 ---
 title: "Web 4.0 Is Open Databases"
 date: 2026-03-29
+topic: essays
 tags: [ai, agents, web, data, mcp, open-data]
 summary: "I asked my AI agent to plan a family escape from Chiang Mai's burning season. It reverse-engineered a proprietary air quality encoding, scraped flights, checked fuel costs, and compared 15 cities across 10 years of data. This is what Web 4.0 actually looks like: open databases + agents that query them."
 ---

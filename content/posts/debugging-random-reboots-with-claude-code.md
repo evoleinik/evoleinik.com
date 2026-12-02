@@ -1,6 +1,7 @@
 ---
 title: "Debugging Random Reboots with Claude Code: A PSU Power Limit Story"
 date: 2025-12-22
+topic: claude-code
 tags: [linux, hardware, debugging, claude-code, ai-assisted-development]
 summary: "How I used Claude Code to diagnose random system reboots caused by PSU power limits - and why AI assistants excel at systematic hardware debugging."
 ---

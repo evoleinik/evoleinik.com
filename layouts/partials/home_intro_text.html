@@ -1,0 +1,3 @@
+{{- /* The home intro as Markdown, with a UTM-tagged airshelf.com link. Called by layouts/index.html
+       (HTML), index.markdown.md and index.llmsfull.txt (the copies agents read), so all say the same. */ -}}
+{{- return replace site.Params.homeInfoParams.Content "{url}" "https://airshelf.com/?utm_source=evoleinik.com&utm_medium=blog&utm_campaign=home_intro" }}

@@ -1,6 +1,7 @@
 ---
 title: "The Real Cost of a Claude Code Session Is the Language Server, Not Claude"
 date: 2026-06-10
+topic: claude-code
 tags: [observability, memory, llm-agents, linux, typescript]
 summary: "Summing RSS says 26 Claude Code sessions eat 50GB. Measuring PSS/USS says 32.5GB — and the entire swing is the TypeScript language server, not Claude."
 ---

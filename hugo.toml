@@ -28,7 +28,7 @@ defaultTheme = 'auto'
 
   [params.homeInfoParams]
   Title = 'Eugene Oleinik'
-  Content = '''Co-founder and CTO of [AirShelf](https://airshelf.com), an Antler-backed startup in Singapore. AirShelf turns sellers' product knowledge and sales rules into sourced answers and offers that buyers and their AI agents can act on.
+  Content = '''Co-founder and CTO of [AirShelf]({url}), an Antler-backed startup in Singapore. AirShelf turns sellers' product knowledge and sales rules into sourced answers and offers that buyers and their AI agents can act on.
 
 Before that I was co-founder and CTO of 12Go, APAC's leading ground transportation OTA. I joined in 2014, and over a decade we scaled it to 50,000 bookings a day with a 45-person remote team.
 
@@ -61,6 +61,32 @@ Before that I was co-founder and CTO of 12Go, APAC's leading ground transportati
   [[params.socialIcons]]
   name = 'rss'
   url = '/index.xml'
+
+# Home page sections, in this order. Every post sets `topic:` to one of these keys, or the build
+# fails (layouts/index.html).
+[[params.topics]]
+  key = 'claude-code'
+  name = 'Claude Code and AI agents'
+
+[[params.topics]]
+  key = 'terminal'
+  name = 'Terminal, SSH and macOS'
+
+[[params.topics]]
+  key = 'models'
+  name = 'AI models'
+
+[[params.topics]]
+  key = 'builds'
+  name = 'CI, deploys and side projects'
+
+[[params.topics]]
+  key = 'essays'
+  name = 'Essays on AI'
+
+[[params.topics]]
+  key = 'business'
+  name = 'Business'
 
 [outputs]
 home = ['HTML', 'RSS', 'LLMS', 'LLMSFULL', 'MARKDOWN']

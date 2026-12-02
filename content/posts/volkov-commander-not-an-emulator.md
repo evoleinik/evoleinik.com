@@ -1,6 +1,7 @@
 ---
 title: "Translating Volkov Commander from 8086 Assembly into Native C and WebAssembly"
 date: 2026-11-02
+topic: builds
 draft: false
 tags: [dos, c, webassembly, assembly, preservation, volkov-commander]
 summary: "Old DOS software usually survives inside an emulator. With vc-linux, I translated Volkov Commander and other classic DOS programs from 8086 instructions into C ahead of time, checked every instruction against a CPU emulator, and compiled the result to native Linux and WebAssembly."

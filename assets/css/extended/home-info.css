@@ -1,3 +1,6 @@
-/* Space between the paragraphs of the home intro (hugo.toml homeInfoParams.Content). */
+/* The home intro (layouts/index.html): photo beside the name, space between paragraphs. */
 .home-info .entry-content p { margin-bottom: 0.6rem; }
 .home-info .entry-content p:last-child { margin-bottom: 0; }
+.home-header { display: flex; align-items: center; gap: 1rem; }
+.home-header h1 { margin: 0; }
+.home-photo { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }

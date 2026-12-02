@@ -18,4 +18,4 @@ Date: {{ .Date.Format "2006-01-02" }}
 {{ end }}
 ## About
 
-{{ with .Site.GetPage "/about" }}{{ .RawContent }}{{ end }}
+{{ partial "home_intro_text.html" . }}

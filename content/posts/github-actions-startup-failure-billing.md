@@ -1,6 +1,7 @@
 ---
 title: "GitHub Actions startup_failure on every run: check billing"
 date: 2026-11-15
+topic: builds
 draft: false
 tags: [github-actions, ci, billing]
 summary: "Every GitHub Actions run fails with startup_failure and no jobs, yet the YAML is fine. Pay the declined invoice, then raise the Actions budget."

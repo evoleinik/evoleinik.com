@@ -1,6 +1,7 @@
 ---
 title: "Revolut vs Wise: Why They Are Different Businesses"
 date: 2026-11-02
+topic: business
 draft: false
 tags: [fintech, revolut, wise, payments, banking]
 summary: "Revolut vs Wise compared on their latest annual numbers. Wise is a money-transfer network that added an account. Revolut is a bank app that added transfers."

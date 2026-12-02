@@ -1,6 +1,7 @@
 ---
 title: "Zero-Friction Database Branching with Neon, Git Hooks, and Claude Code"
 date: 2026-01-07
+topic: claude-code
 tags: ["postgres", "neon", "devtools", "ai-development", "claude-code", "git"]
 ---
 

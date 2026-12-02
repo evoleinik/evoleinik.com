@@ -1,6 +1,7 @@
 ---
 title: "Copies of Copies: Why AI Answers Drift, and Why Facts Need a Source Attached"
 date: 2026-11-04
+topic: essays
 draft: false
 tags: [ai, search, ai-overviews, provenance, misinformation, ai-agents]
 images: [/images/copies-of-copies.png]

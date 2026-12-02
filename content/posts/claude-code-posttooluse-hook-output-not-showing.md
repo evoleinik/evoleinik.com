@@ -1,6 +1,7 @@
 ---
 title: "Claude Code PostToolUse hook output not showing: use JSON"
 date: 2026-11-15
+topic: claude-code
 tags: [claude-code, hooks, posttooluse, ai-agents]
 summary: "A PostToolUse hook that prints plain text is ignored by Claude. Return additionalContext JSON, or exit 2 with stderr, and Claude reads the message."
 draft: false

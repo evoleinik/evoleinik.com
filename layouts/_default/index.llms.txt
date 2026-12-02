@@ -8,7 +8,7 @@
 {{ end }}
 ## About
 
-- [About]({{ "about/" | absURL }})
+- [About Eugene Oleinik]({{ "/" | absURL }})
 - [GitHub](https://github.com/evoleinik)
 - [LinkedIn](https://linkedin.com/in/evoleinik)
 - [Email](mailto:ev@evoleinik.com)

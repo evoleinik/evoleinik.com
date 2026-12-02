@@ -1,6 +1,7 @@
 ---
 title: "The Loop Changes Everything: Why Embodied AI Breaks Current Alignment Approaches"
 date: 2025-12-22
+topic: essays
 tags: [ai-safety, robotics, alignment, systems-architecture]
 summary: "Chat models are stateless and safe by architecture. Embodied robots need persistent loops, memory, and self-models - and that's where alignment gets genuinely hard."
 ---

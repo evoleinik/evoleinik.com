@@ -1,6 +1,7 @@
 ---
 title: "AI Agent Sandbox Types for Codex and Claude Code"
 date: 2026-11-20
+topic: claude-code
 draft: false
 tags: [ai-agents, sandbox, codex, claude-code, bubblewrap, security]
 summary: "Your coding agent can read every key on your disk. Turn on its built-in sandbox and jail networked jobs with bubblewrap. Most teams need no hosted VM."

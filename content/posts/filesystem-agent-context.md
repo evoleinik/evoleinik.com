@@ -1,6 +1,7 @@
 ---
 title: "The Best Agent Architecture Is Already in Your Terminal"
 date: 2026-01-12
+topic: claude-code
 slug: filesystem-agent-context
 tags:
   - ai

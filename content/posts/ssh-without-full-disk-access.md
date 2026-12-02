@@ -1,6 +1,7 @@
 ---
 title: "Reading WhatsApp from an AI Agent Without Giving SSH Full Disk Access"
 date: 2026-10-31
+topic: terminal
 tags: [macos, security, ai-agents, ssh, cli]
 summary: "The usual advice for reading protected Mac data over SSH is to give sshd Full Disk Access. That hands every SSH login your Mail, Messages and Safari history. A 154-line launcher gives the grant to one fixed program instead."
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Korea's Green License Plates: From Shame to Status Symbol"
 date: 2026-11-03
+topic: business
 draft: false
 tags: [south-korea, tax, cars, policy, incentives, ai]
 summary: "In 2024 South Korea put green license plates on company cars worth 80 million won or more. Luxury sales fell, then the plate became a status symbol."

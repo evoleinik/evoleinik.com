@@ -1,6 +1,7 @@
 ---
 title: "Claude Code stuck in a loop: a CLAUDE.md rule and a hook"
 date: 2026-11-13
+topic: claude-code
 tags: [claude-code, ai-agents, claude-md, hooks]
 summary: "Claude Code going in circles on the same bug? Add a dead-end rule to CLAUDE.md and a UserPromptSubmit hook that triggers it."
 ---

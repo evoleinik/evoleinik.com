@@ -1,6 +1,7 @@
 ---
 title: "CLAUDE.md: Building Persistent Memory for AI Coding Agents"
 date: 2025-12-22
+topic: claude-code
 tags: [claude-code, ai-agents, developer-tools, productivity]
 summary: "How to use a curated CLAUDE.md file as institutional memory for Claude Code, so your AI agent stops repeating the same mistakes every session."
 ---

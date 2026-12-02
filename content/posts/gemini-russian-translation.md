@@ -1,6 +1,7 @@
 ---
 title: "Why Gemini Translates Into Russian Better Than Claude and GPT"
 date: 2026-10-31
+topic: models
 tags: [ai, llm, translation, gemini, russian]
 summary: "For months I have sent every Russian translation through Gemini, because Claude's Russian reads like American English. I assumed Google's search index was the reason. The data says Gemini really is ahead, but the lead is one year old, and it is not the index or the tokenizer."
 ---

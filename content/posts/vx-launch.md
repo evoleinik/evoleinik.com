@@ -1,6 +1,7 @@
 ---
 title: "Agent Experience (AX): 10 Principles for CLI Tools AI Agents Can Actually Use"
 date: 2026-02-27
+topic: claude-code
 tags: [cli, vercel, ai-agents, agent-experience, bun, developer-tools]
 summary: "We have UX. We have DX. But AI agents are now the primary users of developer tools, and nobody's designing for them. Here are 10 principles from watching real agent behavior through usage telemetry."
 ---

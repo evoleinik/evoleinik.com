@@ -1,6 +1,7 @@
 ---
 title: "Gemini CLI stuck or hangs with no reply: escape the @"
 date: 2026-11-15
+topic: models
 draft: false
 tags: [gemini-cli, headless, git-diff, debugging]
 summary: "Gemini CLI stuck or hangs with no reply when the prompt holds an @, like a git diff @@ line. Put a backslash before each @, or run from an empty folder."

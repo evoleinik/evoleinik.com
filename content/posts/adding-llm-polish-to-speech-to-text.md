@@ -1,6 +1,7 @@
 ---
 title: "Adding LLM Polish to a Speech-to-Text App"
 date: 2025-12-22
+topic: builds
 tags: [rust, macos, llm, speech-to-text, groq]
 summary: "How I added an optional LLM post-processing step to clean up voice transcriptions, with lessons on prompt engineering and graceful degradation."
 ---

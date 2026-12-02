@@ -1,6 +1,7 @@
 ---
 title: "Vercel Deployment Blocked by Commit Email or Author: Fix"
 date: 2026-11-15
+topic: builds
 draft: false
 tags: [vercel, github, git, deployments]
 summary: "Vercel deployment blocked because the commit email or author is not on your team. Push a commit by a team member. Merge outside PRs with a merge commit."

@@ -1,0 +1,44 @@
+{{- define "main" }}
+{{- /* Home: intro, Most read, then every post grouped by topic (hugo.toml params.topics), so each post
+       is one click from here. A post whose `topic:` is missing or unknown fails the build. */}}
+{{- $posts := where site.RegularPages "Section" "posts" }}
+{{- $keys := slice }}{{ range site.Params.topics }}{{ $keys = $keys | append .key }}{{ end }}
+{{- range $posts }}
+  {{- if not (in $keys .Params.topic) }}
+    {{- errorf "%s: topic %q is not one of %v (hugo.toml params.topics)" .File.Path .Params.topic $keys }}
+  {{- end }}
+{{- end }}
+
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info">
+  <header class="entry-header home-header">
+    <img class="home-photo" src="/images/eugene-oleinik.jpg" width="88" height="88" alt="Eugene Oleinik">
+    <h1>{{ .Title | markdownify }}</h1>
+  </header>
+  <div class="entry-content">
+    {{ partial "home_intro_text.html" . | markdownify }}
+  </div>
+  <footer class="entry-footer">
+    {{ partial "social_icons.html" (dict "align" .AlignSocialIconsTo) }}
+  </footer>
+</article>
+{{- /* An AirShelf click is counted as the Vercel custom event "home_intro_click", and again on
+       airshelf.com through the UTM tags. */}}
+<script>document.querySelectorAll('.home-info .entry-content a[href^="https://airshelf.com"]').forEach(function (a) { a.addEventListener('click', function () { window.va('event', { name: 'home_intro_click' }); }); });</script>
+{{- end }}
+
+{{- partial "most_read.html" . }}
+
+{{- range $topic := site.Params.topics }}
+{{- with where $posts "Params.topic" $topic.key }}
+<section class="topic" id="{{ $topic.key }}" aria-labelledby="topic-{{ $topic.key }}">
+  <h2 id="topic-{{ $topic.key }}">{{ $topic.name }}</h2>
+  <ul>
+    {{- range .ByDate.Reverse }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2006" }}</time></li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+{{- end }}
+{{- end }}

@@ -1,6 +1,7 @@
 ---
 title: "How We Make Claude Remember: Learnings Over Skills"
 date: 2026-02-02
+topic: claude-code
 tags: ["ai", "agents", "claude-code", "skills", "productivity"]
 summary: "Skills don't reliably auto-invoke. We built a three-layer system: searchable learnings files, a curation skill, and a post-commit hook that reminds you to document."
 ---

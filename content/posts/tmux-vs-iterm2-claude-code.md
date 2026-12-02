@@ -1,6 +1,7 @@
 ---
 title: "tmux vs iTerm2 for Claude Code: Use Both With tmux -CC"
 date: 2026-11-15
+topic: terminal
 draft: false
 tags: [tmux, iterm2, claude-code, ssh, terminal, macos]
 summary: "tmux vs iTerm2 is a false choice. iTerm2 is the Mac terminal and tmux keeps server sessions alive. Use both with tmux -CC and set it up for Claude Code."

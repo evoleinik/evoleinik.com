@@ -1,6 +1,7 @@
 ---
 title: "Why is Gemini called Argon? Gemini 4 model names explained"
 date: 2026-11-20
+topic: models
 draft: false
 tags: [gemini, gemini-4, google, llm, model-selection]
 summary: "Gemini 4 models are named Hydrogen, Carbon and Argon. The element numbers don't match the tiers. Carbon is top, Argon is efficient, Hydrogen is fast."

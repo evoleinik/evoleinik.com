@@ -1,6 +1,7 @@
 ---
 title: "The Iteration Trap: When AI Makes You a Spectator"
 date: 2025-12-28
+topic: essays
 tags: [ai, productivity, llm]
 summary: "The iteration trap is really a clarity trap. You iterate because you don't know what you want."
 priority: high

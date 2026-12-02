@@ -1,6 +1,7 @@
 ---
 title: "What to Do While Claude Code Is Running"
 date: 2026-11-27
+topic: claude-code
 draft: false
 tags: [claude-code, ai-agents, productivity, context-switching, lean]
 summary: "Most Claude Code turns end in under 3 minutes, so a second session just queues for you. Measure your waits, then sort them by length."

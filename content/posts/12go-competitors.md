@@ -1,6 +1,7 @@
 ---
 title: "12Go competitors: why 12Go is hard to beat in Asia"
 date: 2026-11-26
+topic: business
 draft: false
 tags: [12go, travelier, ground-transport, ai-search, marketplaces]
 summary: "12Go holds the sales channel, the operator software and the AI answer at once. A newcomer cannot win one without the other two."

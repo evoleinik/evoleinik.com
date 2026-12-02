@@ -1,6 +1,7 @@
 ---
 title: "The Path Has To Exist: Fixing Claude Code's CI Panel for Remote Dev (Without Melting a CPU)"
 date: 2026-06-09
+topic: claude-code
 tags: [claude-code, macos, fuse-t, sshfs, git-worktree, remote-development, devtools, open-source]
 summary: "Claude Code's desktop CI panel shells out to local gh in the session's working directory — a remote path that doesn't exist on my Mac. I fixed the premise by making the path exist: first with a FUSE-T mount that pinned a CPU at 100%, then with a git-worktree mirror that doesn't. Plus the open-source tool that does it for you."
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Automatic Research Loops Need an Honest Scorer"
 date: 2026-11-03
+topic: essays
 draft: false
 tags: [ai, llm, llm-as-judge, autoresearch, backtesting, evaluation, methodology]
 aliases: [/posts/ai-review-panel-rank-not-rewrite/]

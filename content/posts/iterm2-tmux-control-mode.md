@@ -1,6 +1,7 @@
 ---
 title: "iTerm2 tmux Integration: How tmux Control Mode (-CC) Works"
 date: 2025-12-22
+topic: terminal
 tags: [terminal, tmux, ssh, remote-development, macos]
 summary: "tmux control mode (tmux -CC) makes iTerm2 show a remote tmux session as native Mac tabs. Sessions survive a dropped SSH link and keep real scrollback."
 ---

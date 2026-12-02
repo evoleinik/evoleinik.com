@@ -1,6 +1,7 @@
 ---
 title: "macOS Self-Signed Code Signing Certificate: Keep App Permissions"
 date: 2025-12-21
+topic: terminal
 tags: [macos, code-signing, development, security]
 summary: "macOS resets Accessibility and Input Monitoring permissions each time you rebuild an ad-hoc signed app. A stable self-signed certificate fixes it."
 ---

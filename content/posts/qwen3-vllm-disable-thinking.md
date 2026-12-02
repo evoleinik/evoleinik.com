@@ -1,6 +1,7 @@
 ---
 title: "Qwen3 Disable Thinking in vLLM: enable_thinking false"
 date: 2026-11-15
+topic: models
 draft: false
 tags: [vllm, qwen3, llm, inference]
 summary: "Qwen3 on vLLM puts <think> blocks in replies. Disable thinking with enable_thinking false in chat_template_kwargs, or split it out with a reasoning parser."

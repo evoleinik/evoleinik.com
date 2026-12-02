@@ -1,6 +1,7 @@
 ---
 title: "Claude Code conversation history missing: cleanupPeriodDays"
 date: 2026-11-15
+topic: claude-code
 draft: false
 tags: [claude-code, cleanupperioddays, rsync, backup]
 summary: "Claude Code deletes session transcripts older than 30 days. Set cleanupPeriodDays in settings.json and archive them without rsync --delete."

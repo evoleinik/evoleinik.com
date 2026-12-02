@@ -1,6 +1,7 @@
 ---
 title: "Building an AI-Powered Changelog GitHub Action"
 date: 2025-12-22
+topic: builds
 tags: [github-actions, ai, open-source, devops]
 summary: "How a 87-line inline script became a reusable GitHub Action for AI-generated changelog summaries posted to Slack."
 ---

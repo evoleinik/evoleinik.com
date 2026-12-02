@@ -1,6 +1,7 @@
 ---
 title: "The AI Data Trap: Why You Can't Opt Out"
 date: 2026-01-28
+topic: essays
 tags: [ai, privacy, startup, strategy]
 summary: "Your competitor uses Claude or GPT to move faster. If you don't, you fall behind. That's the trap."
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Serve Markdown to AI Agents (10x Smaller Payloads)"
 date: 2026-02-02
+topic: claude-code
 tags: ["ai", "agents", "web", "markdown", "http"]
 summary: "An entire infrastructure layer (CSS, JS, frameworks) is becoming optional for a growing class of consumers. Here's how to serve markdown via HTTP content negotiation."
 ---
