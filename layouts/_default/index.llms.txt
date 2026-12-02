@@ -4,7 +4,7 @@
 
 ## Posts
 {{ range (where .Site.RegularPages "Section" "posts") }}
-- [{{ .Title }}]({{ .Permalink }}){{ with .Params.summary }}: {{ . }}{{ end }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Date.Format "2006-01-02" }}.{{ with .Params.summary }} {{ . }}{{ end }}
 {{ end }}
 ## About
 
