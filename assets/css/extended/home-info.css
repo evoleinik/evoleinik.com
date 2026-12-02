@@ -4,3 +4,6 @@
 .first-entry .home-header { display: flex; align-items: center; gap: 1rem; overflow: visible; }
 .home-header h1 { margin: 0; }
 .home-photo { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+/* Links in the intro looked like plain text in both themes; give them a quiet underline. */
+.home-info .entry-content a { color: var(--primary); text-decoration: underline; text-decoration-color: var(--tertiary); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.home-info .entry-content a:hover { text-decoration-color: var(--primary); }
