@@ -5,7 +5,7 @@ theme = 'PaperMod'
 
 [params]
 author = 'Eugene Oleinik'
-description = 'Building things that work.'
+description = 'How-to notes on Claude Code, AI agents and developer tools, from the co-founder and CTO of AirShelf.'
 # Closing line of every post, in HTML and in the Markdown copy agents read. {url} becomes a
 # UTM-tagged airshelf.com link (layouts/partials/author_line_text.html).
 authorLine = '''I'm Eugene Oleinik, co-founder and CTO of [AirShelf]({url}). AirShelf turns sellers' product knowledge and sales rules into sourced answers and offers that buyers and their AI agents can act on.'''
@@ -32,7 +32,7 @@ defaultTheme = 'auto'
 
 Before that I was co-founder and CTO of 12Go, APAC's leading ground transportation OTA. I joined in 2014, and over a decade we scaled it to 50,000 bookings a day with a 45-person remote team.
 
-**Projects:** [notanemulator.com](https://notanemulator.com/) (DOS programs translated to C, not emulated) · [fnkey](https://github.com/evoleinik/fnkey) · [feeder](https://github.com/evoleinik/feeder) · [ai-9p](https://github.com/evoleinik/ai-9p)'''
+**Projects:** [notanemulator.com](https://notanemulator.com/) (DOS programs translated to C, not emulated) · [fnkey](https://github.com/evoleinik/fnkey) (hold Fn, speak, paste) · [unchatty](https://github.com/evoleinik/unchatty) (make Claude Code write plainly) · [claude-grep](https://github.com/evoleinik/claude-grep) · [agent-exporter](https://github.com/evoleinik/agent-exporter)'''
 
   [[params.socialIcons]]
   name = 'github'
