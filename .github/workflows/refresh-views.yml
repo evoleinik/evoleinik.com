@@ -38,3 +38,14 @@ jobs:
             exit 1
           fi
           echo "view counts as of $asof"
+
+      # Agents that send "Accept: text/markdown" get the post's index.md (the routes in vercel.json).
+      # Vercel serves the HTML instead if those routes stop matching, and nothing else would notice.
+      - name: Check agents still get Markdown
+        run: |
+          for u in https://evoleinik.com/ https://evoleinik.com/posts/iterm2-tmux-control-mode/; do
+            ct=$(curl -fsS -o /dev/null -w '%{content_type}' -H 'Accept: text/markdown' "$u")
+            case "$ct" in text/markdown*) echo "$u -> $ct" ;;
+              *) echo "::error::$u answered '$ct' to Accept: text/markdown. Check the routes in vercel.json."; exit 1 ;;
+            esac
+          done
