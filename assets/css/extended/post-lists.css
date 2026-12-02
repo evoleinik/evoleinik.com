@@ -2,9 +2,9 @@
    Plain rows: no bullets, no underline until hover, so 38 titles read as a list and not as 38 links. */
 .most-read { margin: 2rem 0 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border); }
 .topic { margin: 2rem 0; }
-.most-read h2, .topic h2 { font-size: 1.1rem; margin: 0 0 0.5rem; }
+.most-read h2, .topic h2 { font-size: 1.15rem; margin: 0 0 0.5rem; }
 .most-read ul, .topic ul { margin: 0; padding: 0; list-style: none; }
 .most-read li, .topic li { margin: 0; padding: 0.3rem 0; line-height: 1.45; }
 .most-read a, .topic a { color: var(--primary); text-decoration: none; }
-.most-read a:hover, .topic a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.most-read a:hover, .topic a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .most-read time, .topic time { color: var(--secondary); font-size: 0.85em; white-space: nowrap; margin-left: 0.4rem; font-variant-numeric: tabular-nums; }
