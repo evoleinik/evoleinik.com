@@ -1,0 +1,3 @@
+/* Space between the paragraphs of the home intro (hugo.toml homeInfoParams.Content). */
+.home-info .entry-content p { margin-bottom: 0.6rem; }
+.home-info .entry-content p:last-child { margin-bottom: 0; }
