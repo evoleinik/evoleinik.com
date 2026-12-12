@@ -39,6 +39,14 @@ jobs:
           fi
           echo "view counts as of $asof"
 
+      # hugo.toml keeps tag pages out of the sitemap, so Google's few crawls go to posts.
+      - name: Check the sitemap lists no tag pages
+        run: |
+          n=$(curl -fsS https://evoleinik.com/sitemap.xml | grep -c '<loc>https://evoleinik.com/\(tags\|categories\)/' || true)
+          if [ "$n" != 0 ]; then
+            echo "::error::sitemap.xml lists $n tag or category pages. Check the [[cascade]] sitemap rule in hugo.toml."; exit 1
+          fi
+
       # Agents that send "Accept: text/markdown" get the post's index.md (the routes in vercel.json).
       # Vercel serves the HTML instead if those routes stop matching, and nothing else would notice.
       - name: Check agents still get Markdown
