@@ -91,6 +91,10 @@ Before that I was co-founder and CTO of 12Go, APAC's leading ground transportati
 [outputs]
 home = ['HTML', 'RSS', 'LLMS', 'LLMSFULL', 'MARKDOWN']
 page = ['HTML', 'MARKDOWN']
+# Tag pages stay for readers, but get no RSS feed and no sitemap entry (cascade below).
+# On 2026-12-12 the sitemap held 126 tag pages beside 41 posts, and 7 posts waited uncrawled.
+taxonomy = ['HTML']
+term = ['HTML']
 
 [outputFormats]
   [outputFormats.LLMS]
@@ -115,3 +119,9 @@ page = ['HTML', 'MARKDOWN']
 [markup]
   [markup.highlight]
   noClasses = false
+
+[[cascade]]
+  [cascade.sitemap]
+    disable = true
+  [cascade.target]
+    kind = '{taxonomy,term}'
