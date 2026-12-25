@@ -10,11 +10,11 @@ If you start several agents over the same long text, OpenAI prompt caching proba
 
 Put the shared text first and end it with a cache breakpoint. Put each agent's instructions after it. Then send one small request before the agents start, so the cache is already written.
 
-In my test with six agents, this cut the cost of input tokens by 72%. The saving on a whole review is smaller, and that number is below.
+In my test with six agents, this cut the cost of input tokens by 72%. On my first 15 live reviews, the whole bill was about 35% lower.
 
 ## Why it was not working
 
-I have a [code reviewer](https://github.com/airshelf/graph-review) that runs six agents on every pull request. The public copy does not have this change yet. One looks for logic errors, one for security holes, and so on. They all read the same diff and the same files.
+I have a [code reviewer](https://github.com/airshelf/graph-review) that runs six agents on every pull request. One looks for logic errors, one for security holes, and so on. They all read the same diff and the same files.
 
 I had written the prompts the natural way. First came "you are the security reviewer", then the pull request:
 
@@ -85,7 +85,7 @@ So each agent's rules now go in a second developer message, after the breakpoint
 
 ## The full example
 
-Save it as `review.py`:
+This is a short version of what I run. The public copy of my reviewer does not have the change yet. Save this as `review.py`:
 
 ```python
 import asyncio
@@ -203,9 +203,15 @@ A whole review saves less than 72%, because the agents also write output and mak
 
 Then I ran four pull requests through both versions, and the new one cost about 17% less. I picked those four because they have known bugs, so much of their cost is checking what the agents found. This trick does not touch that part.
 
-So the saving depends on how much of your bill is the shared first read.
+## What it saved on live reviews
 
-These are test runs. I don't have the saving on live reviews yet.
+The first 15 live reviews cost about 35% less than they would have with the old layout.
+
+I can't run a live review both ways, so the old price is a calculation. I took the same 15 reviews and priced each agent's first call as a full cache write. I checked the method on the 19 old reviews, and it came within about 1% of what those first calls really cost.
+
+My plain average fell by more than 35%, but I don't count that. The new pull requests were smaller, and more of the new runs were short follow-up reviews.
+
+The saving went from 12% on one review to 56% on another. It depends on how much text the agents share. The input of the first calls used to be 43% of my bill, and now it is 18% with the warm-up included.
 
 ## Compare only the first run
 
@@ -233,7 +239,7 @@ llm.invoke([
 
 You are changing the prompt, so check the answers as well as the bill. In the old version my agents read their job first and the pull request second. In the new one it is the other way round, and that could change what they find.
 
-So I ran both versions on five pull requests with nine known bugs, three times each. That gives each version 27 chances to catch a bug. The old order caught 20 and the new order caught 20. Another agent did the scoring, and it did not know which version it was looking at.
+So before the change went live, I ran both versions on five pull requests with nine known bugs, three times each. That gives each version 27 chances to catch a bug. The old order caught 20 and the new order caught 20. Another agent did the scoring, and it did not know which version it was looking at.
 
 This is a small test. It rules out a big loss, but a small one could still hide in it.
 
