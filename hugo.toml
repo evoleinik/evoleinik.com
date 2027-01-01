@@ -30,7 +30,7 @@ defaultTheme = 'auto'
   Title = 'Eugene Oleinik'
   Content = '''Co-founder and CTO of [AirShelf]({url}), an Antler-backed startup in Singapore. AirShelf turns sellers' product knowledge and sales rules into sourced answers and offers that buyers and their AI agents can act on.
 
-Before that I was co-founder and CTO of 12Go, APAC's leading ground transportation OTA. I joined in 2014, and over a decade we scaled it to 50,000 bookings a day with a 45-person remote team.
+Before that I was co-founder and CTO of 12Go, APAC's leading ground transportation OTA. I joined in 2014, and over a decade we scaled it to 30,000 bookings a day with a 45-person remote team.
 
 **Projects:** [notanemulator.com](https://notanemulator.com/) (DOS programs translated to C, not emulated) · [fnkey](https://github.com/evoleinik/fnkey) (hold Fn, speak, paste) · [unchatty](https://github.com/evoleinik/unchatty) (make Claude Code write plainly) · [claude-grep](https://github.com/evoleinik/claude-grep) · [agent-exporter](https://github.com/evoleinik/agent-exporter)'''
 
